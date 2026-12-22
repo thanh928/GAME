@@ -1,0 +1,24 @@
+VO LAM GIANG HO - BAN 2D HD, 3 KHU VUC x 5 MAN
+
+CAI DAT
+1. Giai nen tat ca tep vao C:\VoLamCamera.
+2. Giu nguyen ten file; neu duoc hoi, cho phep ghi de vo_lam_hand_hd_fixed.py.
+3. Bam dup CHAY_VO_LAM_HD.bat.
+
+DI CHUYEN VA QUA MAN
+- Dua ca hai ban tay vao camera.
+- Dua vi tri hai ban tay ve phia ben PHAI cua khung camera (hon 66% chieu ngang): nhan vat di sang phai.
+- Dua hai ban tay ve phia ben TRAI (duoi 34% chieu ngang): nhan vat di sang trai.
+- Vung giua: dung lai.
+- Danh het quai trong man, sau do di den cong xanh o CUOI BEN PHAI ban do de tu dong sang man tiep theo.
+- Man 5 cua khu vuc se dan sang khu vuc tiep theo; hoan thanh ca 15 man se quay lai menu.
+
+KY NANG BAN PHIM
+J: Kiem khi xanh | K: Rong lua | L: Loi dien
+U: Phuong hoang lua | I: Kiem vu | O: Kiem tran
+
+PHIM KHAC
+1-3: chon khu vuc trong menu | F1-F5: chon man | ENTER: bat dau
+M: menu chon man | R: choi lai | ESC: thoat
+
+Luu y: Webcam van nhan dien hai ban tay; khong dung nhan dien mat/toan than.
